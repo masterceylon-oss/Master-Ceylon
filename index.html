@@ -1,0 +1,95 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Master Ceylon | Starter Site</title>
+    <meta name="description" content="Personal website starter template: portfolio, projects, blog, and contact.">
+    <meta name="author" content="Master Ceylon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script defer src="assets/js/script.js"></script>
+
+  </head>
+  <body>
+    
+<header class="site-header">
+  <a class="logo" href="index.html" aria-label="Home">Master Ceylon</a>
+  <nav class="nav" aria-label="Primary">
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation">☰</button>
+    <ul id="primary-menu" class="nav-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+</header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Hi, I'm <span class="accent">Master Ceylon</span>.</h1>
+          <p class="lead">Analytics student & former Customer Strategic and Planning Executive at Unilever Sri Lanka. I turn data into decisions.</p>
+          <div class="cta">
+            <a class="btn primary" href="projects.html">View Projects</a>
+            <a class="btn secondary" href="assets/Master Ceylon_CV.pdf" download>Download CV</a>
+          </div>
+        </div>
+        <img class="hero-img" src="assets/img/placeholder-hero.png" alt="Illustration representing analytics and business insights">
+      </section>
+
+      <section class="highlights">
+        <h2>What I do</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Business Analytics</h3>
+            <p>Modeling, dashboards, and insights to drive commercial outcomes.</p>
+          </article>
+          <article class="card">
+            <h3>Planning & Strategy</h3>
+            <p>Demand forecasting, portfolio optimization, and go-to-market planning.</p>
+          </article>
+          <article class="card">
+            <h3>Data Storytelling</h3>
+            <p>Clear visuals and narratives for stakeholders and leadership.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="featured">
+        <h2>Featured work</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="assets/img/placeholder-project.png" alt="Project thumbnail">
+            <h3>FMCG Demand Forecast</h3>
+            <p>ARIMA vs. Prophet comparison on Sri Lanka home care category.</p>
+            <a class="btn tertiary" href="projects.html#forecast">Read more</a>
+          </article>
+          <article class="card">
+            <img src="assets/img/placeholder-project.png" alt="Project thumbnail">
+            <h3>Trade Promotion ROI</h3>
+            <p>Mixed media model estimating incremental lift by channel.</p>
+            <a class="btn tertiary" href="projects.html#tpr">Read more</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    
+<footer class="site-footer">
+  <p>© <span id="year"></span> Master Ceylon. All rights reserved.</p>
+  <ul class="social" aria-label="Social links">
+    <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+    <li><a href="#" aria-label="GitHub">GitHub</a></li>
+    <li><a href="#" aria-label="X/Twitter">X</a></li>
+  </ul>
+</footer>
+
+  </body>
+</html>
